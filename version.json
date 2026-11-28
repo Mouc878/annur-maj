@@ -1,8 +1,8 @@
 {
-  "versionCode": 113,
-  "versionName": "3.17.92",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.92/An-Nur-v3.17.92.apk",
-  "sha256": "b406ccecbb607b7bba15114157c639ec3e74ef27e92467f609a3abe4fbdb8c65",
-  "sizeBytes": 155556839,
-  "notes": "Nouveautés .92 : la Qibla est de retour, et elle est automatique — tu ouvres l'écran et tout se fait seul : ta position est trouvée, l'angle de la Kaaba est calculé et la rose tourne en direct avec ton téléphone, corrigée vers le nord vrai. Les Prêches ne font plus bouger l'app : l'ouverture qui pouvait geler plusieurs secondes est maintenant immédiate, et les grosses pages (Nader, Youssef, Kishk) s'affichent par tranches avec un repère de position — aucun titre perdu, le catalogue reste entier (3 493). La section est rangée en 5 zones claires : Reprendre, Écouter par format, Prédicateurs, Découvrir, Catalogue complet. Les visages des prédicateurs qui en ont un sont affichés en médaillon dans la grille et sur leur page, en format uniforme. En thème nuit, les titres des zones restent lisibles. Vérifié par la campagne de tests automatisée complète sur le fichier signé (zéro erreur, 8 294 contrôles)."
+  "versionCode": 114,
+  "versionName": "3.17.93",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.93/An-Nur-v3.17.93.apk",
+  "sha256": "ffc67afc390f22d524d22803f1c9d9b5174532e8f035b682faf45f2f6d68fe30",
+  "sizeBytes": 155614184,
+  "notes": "Nouveautés .93 : deux visages de plus dans les Prêches — 'Othman Abou Laïth Al-Armany et Abou Hamaad Sulaiman Al-Hayiti affichent désormais leur portrait dans la grille des prédicateurs et sur leur page, en format uniforme comme les neuf autres. Les six prédicateurs qui ne publient pas leur visage (Youssef, Sidati, Abou Asma, Plesel, Mounir, Amjed) restent en initiales, comme avant. Rien d'autre ne change : le catalogue (3 493 titres), la Qibla automatique et le rangement des Prêches de la .92 sont identiques. Vérifié par la campagne de tests automatisée complète sur le fichier signé (8 294 contrôles, aucun défaut du produit)."
 }
