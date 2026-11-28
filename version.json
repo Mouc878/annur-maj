@@ -1,8 +1,8 @@
 {
-  "versionCode": 112,
-  "versionName": "3.17.91",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.91/An-Nur-v3.17.91.apk",
-  "sha256": "905a29379369accef22fc016ab8c2daa03d62cbe54363c4709b3e32dd19d75dc",
-  "sizeBytes": 155605992,
-  "notes": "Nouveautés .91 : les Prêches grandissent et s'organisent — 3 493 prêches au catalogue (+1 318) : les cours de Youssef Abou Anas en séries complètes et ordonnées (Al-Wajîz 123 épisodes, Jugements Fondamentaux, Lumière de la Foi, Tafsîr Saadi…), le Tafsîr Juz 'Amma de Plesel (72 épisodes), les séries de Sidati, et le fonds de Cheikh Kishk audité puis intégré (+534). La section Prêches est réorganisée : séries de cours groupées avec reprise de l'épisode en cours, pages des prédicateurs complètes, recherche qui retrouve une série même sans les accents, et la reprise d'écoute désormais pour tout le monde. Le badge Premium des Outils ne change plus de forme. Vérifié par la campagne de tests automatisée complète sur le fichier signé (zéro erreur, 8 224 contrôles)."
+  "versionCode": 113,
+  "versionName": "3.17.92",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.92/An-Nur-v3.17.92.apk",
+  "sha256": "b406ccecbb607b7bba15114157c639ec3e74ef27e92467f609a3abe4fbdb8c65",
+  "sizeBytes": 155556839,
+  "notes": "Nouveautés .92 : la Qibla est de retour, et elle est automatique — tu ouvres l'écran et tout se fait seul : ta position est trouvée, l'angle de la Kaaba est calculé et la rose tourne en direct avec ton téléphone, corrigée vers le nord vrai. Les Prêches ne font plus bouger l'app : l'ouverture qui pouvait geler plusieurs secondes est maintenant immédiate, et les grosses pages (Nader, Youssef, Kishk) s'affichent par tranches avec un repère de position — aucun titre perdu, le catalogue reste entier (3 493). La section est rangée en 5 zones claires : Reprendre, Écouter par format, Prédicateurs, Découvrir, Catalogue complet. Les visages des prédicateurs qui en ont un sont affichés en médaillon dans la grille et sur leur page, en format uniforme. En thème nuit, les titres des zones restent lisibles. Vérifié par la campagne de tests automatisée complète sur le fichier signé (zéro erreur, 8 294 contrôles)."
 }
