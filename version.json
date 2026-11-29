@@ -1,8 +1,8 @@
 {
-  "versionCode": 115,
-  "versionName": "3.17.94",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.94/An-Nur-v3.17.94.apk",
-  "sha256": "bbe6c6c0f606c2123453070e8c4b4f73397fe453a2fffa1dfbc1969f5e08e0e3",
-  "sizeBytes": 155626473,
-  "notes": "Nouveautés .94 : le lecteur ne coupe plus tout seul. Seul un arrêt que vous demandez est définitif ; si le son s'arrête à cause du téléphone (un appel, une autre application, le réseau, l'adhan, le système qui ferme l'application), la lecture repart automatiquement, à l'endroit exact où elle s'était arrêtée. Dans les Prêches, vous pouvez maintenant filtrer par langue (français, arabe, anglais) et ne voir que les titres avec sous-titres. Un défaut qui affichait parfois une page blanche en revenant en arrière sur la page d'un prédicateur est corrigé. Vérifié par la campagne de tests automatisée complète sur le fichier signé (11 463 contrôles, aucun défaut) — dont plus d'un milliard d'événements simulés sur le lecteur, sans aucune coupure définitive d'origine système."
+  "versionCode": 116,
+  "versionName": "3.17.95",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.95/An-Nur-v3.17.95.apk",
+  "sha256": "d1db2d1332979a3e06cd7d192e471846482e176fda8f29bf295c6bcec14014b1",
+  "sizeBytes": 155626471,
+  "notes": "Nouveautés .95 : la Qibla devient parfaite. La direction reste juste quand vous tournez le téléphone en paysage. Si l'appareil est trop incliné, l'écran vous demande de le poser plus à plat au lieu d'afficher une direction incertaine. L'écran n'annonce « nord vrai » que lorsque la correction magnétique est réellement appliquée, et la précision de votre position est maintenant affichée. La boussole est plus stable à l'arrêt et suit votre main sans retard ; le message de calibrage n'apparaît que lorsqu'il est vraiment nécessaire ; les angles s'affichent au dixième de degré. Vérifié par la campagne de tests automatisée complète sur le fichier signé (11 583 contrôles, aucun défaut)."
 }
