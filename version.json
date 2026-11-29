@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "3.17.93",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.93/An-Nur-v3.17.93.apk",
-  "sha256": "ffc67afc390f22d524d22803f1c9d9b5174532e8f035b682faf45f2f6d68fe30",
-  "sizeBytes": 155614184,
-  "notes": "Nouveautés .93 : deux visages de plus dans les Prêches — 'Othman Abou Laïth Al-Armany et Abou Hamaad Sulaiman Al-Hayiti affichent désormais leur portrait dans la grille des prédicateurs et sur leur page, en format uniforme comme les neuf autres. Les six prédicateurs qui ne publient pas leur visage (Youssef, Sidati, Abou Asma, Plesel, Mounir, Amjed) restent en initiales, comme avant. Rien d'autre ne change : le catalogue (3 493 titres), la Qibla automatique et le rangement des Prêches de la .92 sont identiques. Vérifié par la campagne de tests automatisée complète sur le fichier signé (8 294 contrôles, aucun défaut du produit)."
+  "versionCode": 115,
+  "versionName": "3.17.94",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.94/An-Nur-v3.17.94.apk",
+  "sha256": "bbe6c6c0f606c2123453070e8c4b4f73397fe453a2fffa1dfbc1969f5e08e0e3",
+  "sizeBytes": 155626473,
+  "notes": "Nouveautés .94 : le lecteur ne coupe plus tout seul. Seul un arrêt que vous demandez est définitif ; si le son s'arrête à cause du téléphone (un appel, une autre application, le réseau, l'adhan, le système qui ferme l'application), la lecture repart automatiquement, à l'endroit exact où elle s'était arrêtée. Dans les Prêches, vous pouvez maintenant filtrer par langue (français, arabe, anglais) et ne voir que les titres avec sous-titres. Un défaut qui affichait parfois une page blanche en revenant en arrière sur la page d'un prédicateur est corrigé. Vérifié par la campagne de tests automatisée complète sur le fichier signé (11 463 contrôles, aucun défaut) — dont plus d'un milliard d'événements simulés sur le lecteur, sans aucune coupure définitive d'origine système."
 }
