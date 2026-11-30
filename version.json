@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "3.17.100",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.100/An-Nur-v3.17.100.apk",
-  "sha256": "e1040569aff605ff1bf80d8f8af69023d701b6638b4059118fd49ca04696b078",
-  "sizeBytes": 155483113,
-  "notes": "3.17.100 — Hifz : fiche détail du mot depuis le récap de récitation (mot en grand, cas expliqué, écoute Husary) ; sévérité de la correction réglable (Douce / Équilibrée / Stricte — Équilibrée inchangée) ; « Teste-moi » : 5 versets tirés de tes révisions, les plus fragiles d’abord, résultat réinjecté dans ta Muraja’a ; témoin de micro animé pendant la dictée et vibration douce au récap ; espaces des écrans de séance Hifz régularisés."
+  "versionCode": 122,
+  "versionName": "3.17.101",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.101/An-Nur-v3.17.101.apk",
+  "sha256": "1540d767d77e3953bd8307670480004feb26c35ae369278d8496b36a40a8e13e",
+  "sizeBytes": 156954846,
+  "notes": "3.17.101 — Hifz : la fiche du mot affiche maintenant, pour le mot touché dans le récap de récitation, comment il se lit et ce qu'il veut dire en français — mot par mot, pour tout le Coran (6 236 versets). La traduction du verset entier reste affichée en dessous, comme avant."
 }
