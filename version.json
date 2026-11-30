@@ -1,8 +1,8 @@
 {
-  "versionCode": 119,
-  "versionName": "3.17.98",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.98/An-Nur-v3.17.98.apk",
-  "sha256": "731f6985d39ed89d93143e9215462fbc1f45100d58a0676a6fd3d8db89a27abc",
-  "sizeBytes": 155474922,
+  "versionCode": 120,
+  "versionName": "3.17.99",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.99/An-Nur-v3.17.99.apk",
+  "sha256": "33143104196a1af4c7ac2b38414415716213ad21b5035e1ac7cf4bf7a00493f8",
+  "sizeBytes": 155474920,
   "notes": "Nouveautés .98 : lot correctif issu de la méga-campagne de tests menée sur la .97 (2,25 milliards d'unités exécutées). Guide : les textes du Witr en forme longue affichaient un mauvais numéro de rak'ah sur deux écrans — corrigés à la source, et une sonde permanente valide désormais le numéro de rak'ah de chaque écran de tous les lecteurs. Coran : chez trois récitants, les timings du dernier verset de nombreuses sourates étaient inversés (fin avant le début), ce qui faussait le suivi de verset en fin de sourate — le suivi normalise maintenant ces bornes à la lecture, sans modifier aucune donnée. Réglages durcis : un réglage corrompu ne désactive plus silencieusement la localisation automatique ; une valeur hors domaine (thème du lecteur, décalage de date Hijri désormais borné à ±1 jour) ne peut plus persister ; une migration ne peut plus écraser un choix de méthode de calcul valide. Sécurité : la suppression d'un livre rejette les identifiants piégés, comme le téléchargement le faisait déjà. Vérifié par la campagne de tests automatisée complète sur le fichier signé (11 686 contrôles, aucun défaut) et une revue indépendante du lot."
 }
