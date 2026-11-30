@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "3.17.99",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.99/An-Nur-v3.17.99.apk",
-  "sha256": "33143104196a1af4c7ac2b38414415716213ad21b5035e1ac7cf4bf7a00493f8",
-  "sizeBytes": 155474920,
-  "notes": "3.17.99 — Version de vérification : le parcours Hifz complet (1 338 leçons, les 30 juz) a été prouvé par une campagne de tests exhaustive (placement, révisions, migrations). Aucun changement de contenu par rapport à la 3.17.98."
+  "versionCode": 121,
+  "versionName": "3.17.100",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.100/An-Nur-v3.17.100.apk",
+  "sha256": "e1040569aff605ff1bf80d8f8af69023d701b6638b4059118fd49ca04696b078",
+  "sizeBytes": 155483113,
+  "notes": "3.17.100 — Hifz : fiche détail du mot depuis le récap de récitation (mot en grand, cas expliqué, écoute Husary) ; sévérité de la correction réglable (Douce / Équilibrée / Stricte — Équilibrée inchangée) ; « Teste-moi » : 5 versets tirés de tes révisions, les plus fragiles d’abord, résultat réinjecté dans ta Muraja’a ; témoin de micro animé pendant la dictée et vibration douce au récap ; espaces des écrans de séance Hifz régularisés."
 }
