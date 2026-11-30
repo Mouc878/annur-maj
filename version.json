@@ -1,8 +1,8 @@
 {
-  "versionCode": 116,
-  "versionName": "3.17.95",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.95/An-Nur-v3.17.95.apk",
-  "sha256": "d1db2d1332979a3e06cd7d192e471846482e176fda8f29bf295c6bcec14014b1",
-  "sizeBytes": 155626471,
-  "notes": "Nouveautés .95 : la Qibla devient parfaite. La direction reste juste quand vous tournez le téléphone en paysage. Si l'appareil est trop incliné, l'écran vous demande de le poser plus à plat au lieu d'afficher une direction incertaine. L'écran n'annonce « nord vrai » que lorsque la correction magnétique est réellement appliquée, et la précision de votre position est maintenant affichée. La boussole est plus stable à l'arrêt et suit votre main sans retard ; le message de calibrage n'apparaît que lorsqu'il est vraiment nécessaire ; les angles s'affichent au dixième de degré. Vérifié par la campagne de tests automatisée complète sur le fichier signé (11 583 contrôles, aucun défaut)."
+  "versionCode": 117,
+  "versionName": "3.17.96",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.96/An-Nur-v3.17.96.apk",
+  "sha256": "e356a10296b48e9a1bcdf11c0a8faa3ab977e02a7aaf1a250a0f851b89c48b7b",
+  "sizeBytes": 155462631,
+  "notes": "Nouveautés .96 : le Guide reconstruit. Les illustrations fausses ont été retirées (une étape sans image juste vaut mieux qu'une image fausse). Le lecteur guidé avance étape par étape, un acte par écran, sans jamais faire défiler la page : boutons Précédent/Suivant et progression toujours visibles, écran gardé allumé pendant la lecture. Les transitions (se relever, s'asseoir) sont devenues des étapes à part entière ; la prière funéraire gagne l'invocation après le quatrième takbir ; au Maghrib, l'invocation avant le salut final est ajoutée ; l'invocation d'Istikhâra arrive juste après le salut. Les invocations tronquées sont complétées en entier depuis les sources de l'application (Istikhâra, Qunut, Tashahhud du Maghrib, invocation pour le défunt, Fatiha). Les cartes d'invocations affichent le texte entier, ou un aperçu annoncé comme tel avec accès au texte complet. Vérifié par la campagne de tests automatisée complète sur le fichier signé (11 583 contrôles, aucun défaut)."
 }
