@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "3.17.103",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.103/An-Nur-v3.17.103.apk",
-  "sha256": "72efa04ea33dca184092bb85c623ec833be107db3792544d3b732b9c852b00c1",
-  "sizeBytes": 156876426,
-  "notes": "3.17.103 — Interface plus silencieuse : les petits sons d'interaction disparaissent de toute la navigation et des exercices. Il ne reste que le son d'accueil à l'ouverture de l'app et le son lors des changements de grands onglets (Accueil, Adhkar, Coran, Hadiths, Tasbih, Guide, Outils). Les sons du Tasbih, du Quiz et du programme Hifz sont retirés ; l'adhan, les lectures du Coran et des Prêches et les prononciations ne changent pas."
+  "versionCode": 125,
+  "versionName": "3.17.104",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.104/An-Nur-v3.17.104.apk",
+  "sha256": "9fb74885387b0bc98d4fe33ddb154ed7fa47ec688038a1a4dcfb49f986f6f414",
+  "sizeBytes": 156880524,
+  "notes": "3.17.104 — Les bonnes actions sont félicitées et tout est enregistré dans ta Progression. Pour un jeûne déclaré, l'app présente à Maghrib la dua de la rupture (Abu Dawud 2357), puis sa félicitation ; la Progression distingue désormais un jour « déclaré » d'un jour « accompli ». Les rituels cochés « Fait », une journée complète des 5 prières, un bloc d'invocations du matin ou du soir terminé et ta leçon Hifz du jour reçoivent chacun leur félicitation avec sa source. La suggestion du jour peut être marquée « Fait » et reste enregistrée."
 }
