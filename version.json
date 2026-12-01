@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "3.17.104",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.104/An-Nur-v3.17.104.apk",
-  "sha256": "9fb74885387b0bc98d4fe33ddb154ed7fa47ec688038a1a4dcfb49f986f6f414",
-  "sizeBytes": 156880524,
-  "notes": "3.17.104 — Les bonnes actions sont félicitées et tout est enregistré dans ta Progression. Pour un jeûne déclaré, l'app présente à Maghrib la dua de la rupture (Abu Dawud 2357), puis sa félicitation ; la Progression distingue désormais un jour « déclaré » d'un jour « accompli ». Les rituels cochés « Fait », une journée complète des 5 prières, un bloc d'invocations du matin ou du soir terminé et ta leçon Hifz du jour reçoivent chacun leur félicitation avec sa source. La suggestion du jour peut être marquée « Fait » et reste enregistrée."
+  "versionCode": 126,
+  "versionName": "3.17.105",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.105/An-Nur-v3.17.105.apk",
+  "sha256": "ef4efda9d6e0a6401a9185b699201b247e925739970b78662ec18bea4a7a195e",
+  "sizeBytes": 156888716,
+  "notes": "3.17.105 — Des horaires de prière justes dans le monde entier. Nouvelles conventions officielles : Malaisie, Singapour, Indonésie, Golfe, Koweït, Qatar, Jordanie, Dubaï et Russie — et dès l'installation, l'app choisit celle de ton pays. Tes ajustements par prière et tes heures fixes s'appliquent maintenant aussi à l'adhan et aux rappels, pas seulement à l'affichage. Aux hautes latitudes, le Fajr et l'Isha d'été suivent une règle de nuit au lieu de tomber à la même heure. La marge de prudence (+2 minutes sur Dhuhr et Maghrib) devient visible et réglable. Et si ton téléphone utilise une ancienne heure du Maroc, l'app te prévient au lieu de calculer faux en silence."
 }
