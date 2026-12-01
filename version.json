@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "3.17.101",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.101/An-Nur-v3.17.101.apk",
-  "sha256": "1540d767d77e3953bd8307670480004feb26c35ae369278d8496b36a40a8e13e",
-  "sizeBytes": 156954846,
-  "notes": "3.17.101 — Hifz : la fiche du mot affiche maintenant, pour le mot touché dans le récap de récitation, comment il se lit et ce qu'il veut dire en français — mot par mot, pour tout le Coran (6 236 versets). La traduction du verset entier reste affichée en dessous, comme avant."
+  "versionCode": 123,
+  "versionName": "3.17.102",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.102/An-Nur-v3.17.102.apk",
+  "sha256": "92e865698fa9c54480f2e2c053adca4a72abd021b0ef1e5e795cff24934e65e2",
+  "sizeBytes": 156958944,
+  "notes": "3.17.102 — Lecteurs : ta pause tient partout. Mettre pause depuis le panneau système, l'écran de verrouillage ou le casque arrête désormais la lecture de façon définitive, exactement comme le bouton pause de l'app — pour le Coran et pour les Prêches. Corrigé aussi : le son ne peut plus continuer alors que le panneau affiche « pause » après une restauration de session."
 }
