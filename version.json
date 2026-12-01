@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "3.17.102",
-  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.102/An-Nur-v3.17.102.apk",
-  "sha256": "92e865698fa9c54480f2e2c053adca4a72abd021b0ef1e5e795cff24934e65e2",
-  "sizeBytes": 156958944,
-  "notes": "3.17.102 — Lecteurs : ta pause tient partout. Mettre pause depuis le panneau système, l'écran de verrouillage ou le casque arrête désormais la lecture de façon définitive, exactement comme le bouton pause de l'app — pour le Coran et pour les Prêches. Corrigé aussi : le son ne peut plus continuer alors que le panneau affiche « pause » après une restauration de session."
+  "versionCode": 124,
+  "versionName": "3.17.103",
+  "apkUrl": "https://github.com/Mouc878/annur-maj/releases/download/v3.17.103/An-Nur-v3.17.103.apk",
+  "sha256": "72efa04ea33dca184092bb85c623ec833be107db3792544d3b732b9c852b00c1",
+  "sizeBytes": 156876426,
+  "notes": "3.17.103 — Interface plus silencieuse : les petits sons d'interaction disparaissent de toute la navigation et des exercices. Il ne reste que le son d'accueil à l'ouverture de l'app et le son lors des changements de grands onglets (Accueil, Adhkar, Coran, Hadiths, Tasbih, Guide, Outils). Les sons du Tasbih, du Quiz et du programme Hifz sont retirés ; l'adhan, les lectures du Coran et des Prêches et les prononciations ne changent pas."
 }
